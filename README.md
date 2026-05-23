@@ -38,3 +38,9 @@ Principales funciones
 -Aplicar filtros de búsqueda.
 -Subir imágenes de jugadores y equipos.
 -Visualizar estadísticas desde un dashboard principal.
+
+## Repositorio GitHub y de Vercel
+
+[Repositorio de gitHub](https://github.com/alvarocf91/Gestion-equipos_DWEC_ICS-IA)
+
+[Repositorio de Vercel](https://gestion-equipos-dwec-ics-ia-tm2v.vercel.app/)
