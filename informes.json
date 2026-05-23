@@ -1,0 +1,26 @@
+[
+  {
+    "id_jugador_mysql": 1,
+    "tipo": "Lesión",
+    "descripcion": "Molestias en el tobillo derecho durante el entrenamiento.",
+    "gravedad": "Media",
+    "estado": "Abierto",
+    "metadatos": {
+      "zona": "Tobillo",
+      "dias_baja": 10,
+      "tratamiento": "Reposo y fisioterapia"
+    }
+  },
+  {
+    "id_jugador_mysql": 3,
+    "tipo": "Informe técnico",
+    "descripcion": "Buen rendimiento defensivo en los últimos partidos.",
+    "gravedad": "Leve",
+    "estado": "Cerrado",
+    "metadatos": {
+      "zona": "General",
+      "dias_baja": 0,
+      "tratamiento": "Seguimiento técnico"
+    }
+  }
+]
